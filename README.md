@@ -8,7 +8,7 @@ This workspace is **not a single git repository**. It is a folder of six indepen
 
 | Document | What it covers |
 | --- | --- |
-| [docs/01-overview.md](docs/01-overview.md) | Product purpose, repo map, tech stack, ports, deploy paths |
+| [01 — Overview](01%20%E2%80%94%20Overview.md) | Product purpose, repo map, tech stack, ports, deploy paths |
 | [docs/02-architecture-and-mfe.md](docs/02-architecture-and-mfe.md) | Shell vs remotes, federation exposes/remotes, bootstrap, routing |
 | [docs/03-runtime-communication.md](docs/03-runtime-communication.md) | How MFEs talk: shared Redux, federated modules, URL, i18n events |
 | [docs/04-state-api-auth.md](docs/04-state-api-auth.md) | Store, RTK Query, JWT/Keycloak, token refresh, backend services |
