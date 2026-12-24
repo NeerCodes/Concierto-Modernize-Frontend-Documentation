@@ -1,4 +1,4 @@
-# Concierto Modernize: Project Documentation
+# Concierto Modernize: Front-End Documentation
 
 How the frontend is built, how the micro frontends (MFEs) work together, and how state, linting and testing are set up. Written from the source code as of 24 December 2026.
 
