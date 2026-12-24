@@ -19,7 +19,7 @@ This workspace is **not a single git repository**. It is a folder of six indepen
 | [09 — Developer handbook](09%20%E2%80%94%20Developer%20handbook.md) | Adding routes, APIs, translations, tests, exposed modules |
 | [10 — Interview questions](10%20%E2%80%94%20Interview%20questions.md) | Interview questions and expected answers |
 | [11 — File map, glossary, and troubleshooting](11%20%E2%80%94%20File%20map%2C%20glossary%2C%20and%20troubleshooting.md) | Key files, terminology, troubleshooting |
-| | [Project in One Shot](Project-in-one-shot.md) | Consolidated project documentation |
+| [-> ** Project in One Shot](Project-in-one-shot.md) | Consolidated project documentation |
 
 
 ## One-minute mental model
