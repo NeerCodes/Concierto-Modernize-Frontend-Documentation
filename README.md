@@ -72,7 +72,7 @@ pnpm run devstart
 # or: pnpm run dev   # Vite HMR on port 3000
 ```
 
-Then open `http://localhost:3000`. Details, env vars, and standalone mode are in [docs/05-local-development.md](docs/05-local-development.md).
+Then open `http://localhost:3000`. Details, env vars, and standalone mode are in [docs/05-local-development.md](05%20%E2%80%94%20Local%20development.md).
 
 ## Notes for publishing
 
