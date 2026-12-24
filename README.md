@@ -9,16 +9,18 @@ This workspace is **not a single git repository**. It is a folder of six indepen
 | Document | What it covers |
 | --- | --- |
 | [01 — Overview](01%20%E2%80%94%20Overview.md) | Product purpose, repo map, tech stack, ports, deploy paths |
-| [docs/02-architecture-and-mfe.md](docs/02-architecture-and-mfe.md) | Shell vs remotes, federation exposes/remotes, bootstrap, routing |
-| [docs/03-runtime-communication.md](docs/03-runtime-communication.md) | How MFEs talk: shared Redux, federated modules, URL, i18n events |
-| [docs/04-state-api-auth.md](docs/04-state-api-auth.md) | Store, RTK Query, JWT/Keycloak, token refresh, backend services |
-| [docs/05-local-development.md](docs/05-local-development.md) | Install, env vars, `dev` vs `devstart`, running the full shell locally |
-| [docs/06-build-and-deploy.md](docs/06-build-and-deploy.md) | Vite production build, Docker, nginx, cache headers, health checks |
-| [docs/07-testing-and-quality.md](docs/07-testing-and-quality.md) | Jest, Testing Library, federation mocks, coverage, ESLint, Prettier, Sonar |
-| [docs/08-domain-workflows.md](docs/08-domain-workflows.md) | Inventory → scan → assess → recommend → studio, plus admin and agents |
-| [docs/09-developer-handbook.md](docs/09-developer-handbook.md) | Day-to-day recipes: add a route, API, translation, test, or exposed module |
-| [docs/10-interview-questions.md](docs/10-interview-questions.md) | Interview questions and expected answers for this frontend |
-| [docs/11-file-map-and-glossary.md](docs/11-file-map-and-glossary.md) | Key files, terms, and troubleshooting |
+| [02 — Architecture and Module Federation](02%20%E2%80%94%20Architecture%20and%20Module%20Federation.md) | Shell vs remotes, federation exposes/remotes, bootstrap, routing |
+| [03 — Runtime communication between MFEs](03%20%E2%80%94%20Runtime%20communication%20between%20MFEs.md) | Shared Redux, federated modules, URL, i18n events |
+| [04 — State, RTK Query, and authentication](04%20%E2%80%94%20State%2C%20RTK%20Query%2C%20and%20authentication.md) | Store, RTK Query, JWT/Keycloak, token refresh, backend services |
+| [05 — Local development](05%20%E2%80%94%20Local%20development.md) | Install, env vars, running the full shell locally |
+| [06 — Build and deploy](06%20%E2%80%94%20Build%20and%20deploy.md) | Vite production build, Docker, nginx, health checks |
+| [07 — Testing and quality](07%20%E2%80%94%20Testing%20and%20quality.md) | Jest, Testing Library, coverage, ESLint, Prettier, Sonar |
+| [08 — Domain workflows](08%20%E2%80%94%20Domain%20workflows.md) | Inventory, scan, assess, recommend, studio |
+| [09 — Developer handbook](09%20%E2%80%94%20Developer%20handbook.md) | Adding routes, APIs, translations, tests, exposed modules |
+| [10 — Interview questions](10%20%E2%80%94%20Interview%20questions.md) | Interview questions and expected answers |
+| [11 — File map, glossary, and troubleshooting](11%20%E2%80%94%20File%20map%2C%20glossary%2C%20and%20troubleshooting.md) | Key files, terminology, troubleshooting |
+| | [Project in One Shot](Project-in-one-shot.md) | Consolidated project documentation |
+
 
 ## One-minute mental model
 
